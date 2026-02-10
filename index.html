@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fryzura</title>
+    <style>
+       
+
+
+    </style>
+    <script>
+        function odkryj() {
+            let krotkie = document.getElementById("radio1").checked;
+            let srednie = document.getElementById("radio2").checked;
+            let poldlugie = document.getElementById("radio3").checked;
+            let dlugie = document.getElementById("radio4").checked;
+                
+            let cena = 0;
+            if (krotkie) (cena = krotkie.value)
+            else if (srednie) (cena = srednie.value)
+            else if (poldlugie) (cena = poldlugie.value)
+            else (cena = dlugie.value)
+            
+            let promocja = cena - 10;
+
+            document.getElementById("wynik").innerHTML = "Cena promocyjna " + promocja;
+            }
+    </script>
+</head>
+<body>
+    
+    <input type="radio" id="radio1" name="radio" value="25"><label>Krótkie</label>
+    <input type="radio" id="radio2" name="radio" value="30"><label>Średnie</label>
+    <input type="radio" id="radio3" name="radio" value="40"><label>Półdługie</label>
+    <input type="radio" id="radio4" name="radio" value="50"><label>Długie</label>
+    <button type="submit" name="Odkryj promocję" onclick="odkryj()">Odkryj promocję</button>
+    <p id="wynik"></p>  
+    
+    
+
+</body>
+</html>
